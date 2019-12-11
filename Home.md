@@ -6,7 +6,6 @@ Tatjana Ratilovskaja\
 **Milline on tiimisisene tööjaotus?**\
 Tööjaotus oli võrdne\
 Kostabi - youtube videote lisamine videotele, githubi faili panemine, Blade Runneri lehe tegemine, wiki kirjutamine.\
-
 Ratilovskaja - Matrixi lehe tegemine ja pealehe tegemine. Filmide alusfaili tegemine.
 
 **Millised raskused esinesid? Mida õppisite?**
