@@ -1,5 +1,5 @@
 **_Mida veebileht tutvustab või mis on selle lehe eesmärk?_**\
-Veebilehe eesmärk on tutvustada kahe lehe loojatele huvitavaks olnud filmi. Lugejale pakutakse nii filmi trailer, paar pilti sellest, kui lühikirjeldus, millele järgneb.
+Veebilehe eesmärk on tutvustada kahe lehe loojatele huvitavaks olnud filmi. Lugejale pakutakse nii filmi trailer, paar pilti sellest, kui lühikirjeldus, millele järgneb.\
 **Kes on tiimiliikmed?**\
 Karl Hans Kostabi\
 Tatjana Ratilovskaja\
